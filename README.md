@@ -43,7 +43,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Folder layout: `backend/`, `frontend/`, `scripts/`. `install.sh` wires up dependencies and loads seed records; after it runs the app has real data to show. Built in Vite (86 files). Full setup details: [`INSTALL.md`](INSTALL.md).
+Folder layout: `backend/`, `frontend/`, `scripts/`. `install.sh` wires up dependencies and loads seed records; after it runs the app has real data to show. Built in Vite (73 files). Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
